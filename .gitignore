@@ -5,7 +5,8 @@ __pycache__/
 .coverage
 .coverage.*
 htmlcov/
-.claude/
+.claude/*
+!.claude/agents/
 docs/superpowers/
 site/
 .superpowers/
